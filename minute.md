@@ -4,8 +4,8 @@
 
 ### Java et son écosystème
 * Kit de développement Java (JDK) vs Environnement d'exécution Java (JRE)
-* Le compilateur javac
-* L’interpréteur java
+* Le compilateur `javac`
+* L’interpréteur `java`
 * L’IDE: téléchargement et installation d’IntelliJ IDEA
 ### Première application Java
 * Anatomie d’une classe Java
