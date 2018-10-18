@@ -16,6 +16,9 @@
 * Java 8 JDK Oracle ([page de téléchargement][jdk8-home])
 * Eclipse JEE 2018-09 ([page de téléchargement][eclipse-home], [télécharger pour Windows 64][eclipse-dl-win])
 * Git ([page de téléchargement][git-home], [télécharger pour Windows][git-dl-win])
+* Apache HTTPD ([page de téléchargement][httpd-home], [télécharger pour Windows 64][httpd-dl-win])
+* Tomcat 9 ([page de téléchargement][tomcat-home], [télécharger des binnaires][tomcat-dl])
+
 
 ### Code source
 * Jardin botanique ([github][botanique-git])
@@ -38,8 +41,12 @@
 
 [eclipse-home]: http://www.eclipse.org/downloads/packages/release/2018-09/r/eclipse-ide-java-ee-developers
 [eclipse-dl-win]: http://mirror.switch.ch/eclipse/oomph/epp/2018-09/R/eclipse-inst-win64.exe
-
+[tomcat-home] https://tomcat.apache.org/download-90.cgi
+[tomcat-dl] http://mirror.ibcp.fr/pub/apache/tomcat/tomcat-9/v9.0.12/bin/apache-tomcat-9.0.12-windows-x64.zip
+[httpd-home] https://www.apachelounge.com/download/
+[httpd-dl-win] https://home.apache.org/~steffenal/VC15/binaries/httpd-2.4.35-win64-VC15.zip
 [git-home]: https://git-scm.com/download
 [git-dl-win]: https://git-scm.com/download/win
+
 [botanique-git]: https://github.com/digammas/botanique
 [slack-invit]: https://formation-jse-proform.slack.com/join/shared_invite/enQtNDM2MTQ0MDM5NjA0LWI3MzY3ZWZlY2Y3ZTA1ZTllOGI1N2FjMTRmMmRmNWQ3OGVlMjM0NGRlNTc4NTBiZTk1ZTU4YmNiNWRiNjA5NjQ 
