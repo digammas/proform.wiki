@@ -21,8 +21,8 @@
 * Jersey JAX-RS 2.1 ([téléchargement][jersey-dl])
 
 ### Code source
-* Smiley Socket ([github][socket-socket])
-* Smiley Web ([github][socket-web])
+* Smiley Socket ([github][smiley-socket])
+* Smiley Web ([github][smiley-web])
 
 ### Outils de communication
 * Discussion ([groupe slack][slack-invit])
