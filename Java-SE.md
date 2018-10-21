@@ -2,7 +2,7 @@
 ## Société Proform
 
 ### Informations générales
-* Formateur Ahmad Shahwan [ahmad@digamma.solutions](mailto:ahmad@digamma.solutions)
+* Formateur Ahmad Shahwan [(ahmad@digamma.solutions)](mailto:ahmad@digamma.solutions)
 * Durée 3 jour
 * Minuté de formation ([html][minute-html], [pdf][minute-pdf])
 
