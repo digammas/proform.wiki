@@ -5,5 +5,5 @@
 1. [Java SE][java-se]
 2. [Java Web][java-web]
 
-[java-se]: Java-SE
-[java-web]: Java-Web
+[java-se]: se
+[java-web]: web
