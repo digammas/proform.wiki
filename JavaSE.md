@@ -1,5 +1,5 @@
 # Formation Java SE
-[Session](../)
+[Sessions](../)
 ## Société Proform
 
 ### Informations générales
