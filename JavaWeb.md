@@ -15,7 +15,7 @@
 ### Téléchargement
 * Java 8 JDK Oracle ([page de téléchargement][jdk8-home])
 * Eclipse JEE 2018-09 ([page de téléchargement][eclipse-home], [télécharger pour Windows 64][eclipse-dl-win])
-* Git ([page de téléchargement][git-home], [télécharger pour Windows][git-dl-win])
+* Putty ([page de téléchargement][putty-home], [télécharger pour Windows 64][putty-dl-win])
 * Apache HTTPD ([page de téléchargement][httpd-home], [télécharger pour Windows 64][httpd-dl-win])
 * Tomcat 9 ([page de téléchargement][tomcat-home], [télécharger des binnaires][tomcat-dl])
 * JSTL 1.2 ([téléchargement][jstl-dl])
@@ -50,6 +50,8 @@
 [git-dl-win]: https://git-scm.com/download/win
 [jstl-dl]: http://central.maven.org/maven2/javax/servlet/jstl/1.2/jstl-1.2.jar
 [jersey-dl]: http://repo1.maven.org/maven2/org/glassfish/jersey/bundles/jaxrs-ri/2.27/jaxrs-ri-2.27.zip
+[putty-home]: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+[putty-dl-win]: https://the.earth.li/~sgtatham/putty/latest/w64/putty.zip
 
 [botanique-git]: https://github.com/digammas/botanique
 [slack-invit]: https://formation-jse-proform.slack.com/join/shared_invite/enQtNDM2MTQ0MDM5NjA0LWI3MzY3ZWZlY2Y3ZTA1ZTllOGI1N2FjMTRmMmRmNWQ3OGVlMjM0NGRlNTc4NTBiZTk1ZTU4YmNiNWRiNjA5NjQ 
