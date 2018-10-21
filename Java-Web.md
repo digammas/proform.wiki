@@ -21,7 +21,8 @@
 * Jersey JAX-RS 2.1 ([téléchargement][jersey-dl])
 
 ### Code source
-* Jardin botanique ([github][botanique-git])
+* Smiley Socket ([github][socket-socket])
+* Smiley Web ([github][socket-web])
 
 ### Outils de communication
 * Discussion ([groupe slack][slack-invit])
@@ -50,5 +51,7 @@
 [putty-home]: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 [putty-dl-win]: https://the.earth.li/~sgtatham/putty/latest/w64/putty.zip
 
-[botanique-git]: https://github.com/digammas/botanique
+[smiley-socket]: https://github.com/digammas/smiley.socket
+[smiley-web]: https://github.com/digammas/smiley.web
+
 [slack-invit]: https://formation-jse-proform.slack.com/join/shared_invite/enQtNDM2MTQ0MDM5NjA0LWI3MzY3ZWZlY2Y3ZTA1ZTllOGI1N2FjMTRmMmRmNWQ3OGVlMjM0NGRlNTc4NTBiZTk1ZTU4YmNiNWRiNjA5NjQ 
