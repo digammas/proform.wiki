@@ -31,7 +31,7 @@
 * Thierry Groussard, JAVA 8 Les fondamentaux du langage Java, Editions ENI, 2014.
 
 [minute-html]: minute
-[minute-pdf]: https://docs.google.com/document/export?format=pdf&id=1k5yqgXd3ovtKonyV7qTcDOEEYA0fudbSUYWFH9piz6E&token=AC4w5ViVWlObrhBfHeVU7uJy2gYWb90sDw%3A1537018679449&ouid=104917218848452103275&includes_info_params=true
+[minute-pdf]: https://docs.google.com/document/export?format=pdf&id=18V8sG0UvaBHnEMs8ixysD36LkEmmGol02IfiqonYZ-c&token=AC4w5VgzKcH_YN7naTyo6Cx5j6ti00GK9g%3A1540143748568&ouid=104917218848452103275&includes_info_params=true
 [slides01-html]: https://docs.google.com/presentation/d/1M9IE7B-FfMy7Sqt75upemNJ2Rh_CtTsPi4cWUmCgEaU/edit?usp=sharing
 [slides02-html]: https://docs.google.com/presentation/d/1aJ6UcgsA17V6-vMOeRX24iSfEQNoWGGCyTCx-U4XPzc/edit?usp=sharing
 [slides01-pdf]: https://docs.google.com/presentation/d/1M9IE7B-FfMy7Sqt75upemNJ2Rh_CtTsPi4cWUmCgEaU/export/pdf?id=1M9IE7B-FfMy7Sqt75upemNJ2Rh_CtTsPi4cWUmCgEaU&pageid=p
