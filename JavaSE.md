@@ -1,5 +1,4 @@
 # Formation Java SE
-[Sessions](../)
 ## Société Proform
 
 ### Informations générales
