@@ -16,7 +16,7 @@
 * Java 8 JDK Oracle ([page de téléchargement][jdk8-home])
 * Eclipse JEE 2018-09 ([page de téléchargement][eclipse-home], [télécharger pour Windows 64][eclipse-dl-win])
 * Putty ([page de téléchargement][putty-home], [télécharger pour Windows 64][putty-dl-win])
-* Apache HTTPD ([page de téléchargement][httpd-home], [télécharger pour Windows 64][httpd-dl-win])
+* Nginx ([page de téléchargement][nginx-home], [télécharger pour Windows 64][nginx-dl-win])
 * Tomcat 9 ([page de téléchargement][tomcat-home], [télécharger des binnaires][tomcat-dl])
 * JSTL 1.2 ([téléchargement][jstl-dl])
 * Jersey JAX-RS 2.1 ([téléchargement][jersey-dl])
@@ -44,8 +44,8 @@
 [eclipse-dl-win]: http://mirror.switch.ch/eclipse/oomph/epp/2018-09/R/eclipse-inst-win64.exe
 [tomcat-home]: https://tomcat.apache.org/download-90.cgi
 [tomcat-dl]: http://mirror.ibcp.fr/pub/apache/tomcat/tomcat-9/v9.0.12/bin/apache-tomcat-9.0.12-windows-x64.zip
-[httpd-home]: https://www.apachelounge.com/download/
-[httpd-dl-win]: https://home.apache.org/~steffenal/VC15/binaries/httpd-2.4.35-win64-VC15.zip
+[nginx-home]: http://nginx.org/en/download.html
+[nginx-dl-win]: http://nginx.org/download/nginx-1.15.5.zip
 [git-home]: https://git-scm.com/download
 [git-dl-win]: https://git-scm.com/download/win
 [jstl-dl]: http://central.maven.org/maven2/javax/servlet/jstl/1.2/jstl-1.2.jar
